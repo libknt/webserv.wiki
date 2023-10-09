@@ -14,6 +14,7 @@ googletest install方法
 $ git clone https://github.com/google/googletest
 $ cd googletest
 $ mkdir build
+$ cd build
 ```
 sudo 権限がある場合
 ```
