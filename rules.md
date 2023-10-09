@@ -29,8 +29,7 @@ $ make install
 ```
 
 ### 静的解析
-[clang tidy](https://clang.llvm.org/extra/index.html "tidy")
-C++コードのバグやコードのスタイルに関する問題を検出するツールで、LLVM/Clangツールセットの一部として提供されている。
+[clang tidy](https://clang.llvm.org/extra/index.html "tidy")   C++コードのバグやコードのスタイルに関する問題を検出するツールで、LLVM/Clangツールセットの一部として提供されている。
 使用方法
 ```
 clang-tidy {file} -- -Wall -Wextra -Werror -std=c++98
@@ -40,8 +39,7 @@ find ./srcs -name '*.cpp' -or -name '*.hpp' | while read file; do
     clang-tidy $file -- -Wall -Wextra -Werror -std=c++98
 done
 ```
-[cppcheck](https://cppcheck.sourceforge.io/ "cppcheck")
-C/C++ソースコードの静的解析ツール
+[cppcheck](https://cppcheck.sourceforge.io/ "cppcheck")   C/C++ソースコードの静的解析ツール
 使用方法
 ```
 cppcheck --enable=all --error-exitcode=1 --inconclusive --force  --suppress=unusedFunction --suppress=unmatchedSuppression --suppress=missingIncludeSystem --std=c++11 ./
