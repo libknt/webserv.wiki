@@ -39,7 +39,17 @@ find ./srcs -name '*.cpp' -or -name '*.hpp' | while read file; do
     clang-tidy $file -- -Wall -Wextra -Werror -std=c++98
 done
 ```
+
 [cppcheck](https://cppcheck.sourceforge.io/ "cppcheck")  :   C/C++ソースコードの静的解析ツール
+install方法
+Debian:
+```
+sudo apt-get install cppcheck
+```
+Mac:
+```
+brew install cppcheck
+```
 使用方法
 ```
 cppcheck --enable=all --error-exitcode=1 --inconclusive --force  --suppress=unusedFunction --suppress=unmatchedSuppression --suppress=missingIncludeSystem --std=c++11 ./
