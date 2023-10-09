@@ -8,6 +8,7 @@ clang-format -i {file}
 find . -name '*.cpp' -or -name '*.hpp' | xargs clang-format -i
 ```
 
+### googletest
 googletest install方法
 ```
 $ git clone https://github.com/google/googletest
