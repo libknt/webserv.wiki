@@ -29,5 +29,5 @@ $ make install
 ```
 
 ### 静的解析
-[clang tidy](https://clang.llvm.org/extra/index.html, "tidy")
-[cppcheck](https://cppcheck.sourceforge.io/, "cppcheck")
+[clang tidy](https://clang.llvm.org/extra/index.html "tidy")
+[cppcheck](https://cppcheck.sourceforge.io/ "cppcheck")
