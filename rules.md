@@ -30,6 +30,18 @@ $ make install
 
 ### 静的解析
 [clang tidy](https://clang.llvm.org/extra/index.html "tidy")  :   C++コードのバグやコードのスタイルに関する問題を検出するツールで、LLVM/Clangツールセットの一部として提供されている。
+
+install
+
+Debian:
+```
+sudo apt install
+sudo apt install clang-tidy
+```
+Mac:
+```
+brew install llvm
+```
 使用方法
 ```
 clang-tidy {file} -- -Wall -Wextra -Werror -std=c++98
@@ -46,7 +58,8 @@ install
 
 Debian:
 ```
-sudo apt-get install cppcheck
+sudo apt install
+sudo apt install cppcheck
 ```
 Mac:
 ```
