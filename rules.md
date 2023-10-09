@@ -42,7 +42,8 @@ done
 
 [cppcheck](https://cppcheck.sourceforge.io/ "cppcheck")  :   C/C++ソースコードの静的解析ツール
 
-install方法
+install
+
 Debian:
 ```
 sudo apt-get install cppcheck
