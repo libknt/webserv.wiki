@@ -26,3 +26,9 @@ sudo権限がない場合
 $ cmake .. -DCMAKE_INSTALL_PREFIX=/path/to/your/custom/directory
 $ make
 $ make install
+```
+
+### 静的解析
+#### clang tidy
+[clang tidy(]https://clang.llvm.org/extra/index.html, "tidy")
+#### cpp check
