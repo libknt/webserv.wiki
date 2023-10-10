@@ -69,3 +69,39 @@ brew install cppcheck
 ```
 cppcheck --enable=all --error-exitcode=1 --inconclusive --force  --suppress=unusedFunction --suppress=unmatchedSuppression --suppress=missingIncludeSystem --std=c++11 ./
 ```
+
+## コーディングルール
+### 命名規則
+- formatを使用
+
+- ディレクトリ名
+  - スネークケース
+
+- ファイル名
+  - 全部スネークケース
+
+- クラス名
+  - パスカルケース
+
+- 変数名
+  - スネークケース
+
+- メンバ変数名
+  - スネークケース
+  - 末尾にアンダースコア
+
+- 関数名
+  - キャメルケース
+
+- 列挙型
+  - アッパースネークケース
+
+- マクロ
+  - アッパースネークケース
+  - できるだけ定数を使う
+
+- 定数
+  - アッパースネークケース
+
+
+
